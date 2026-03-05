@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="stylesheet" href="style.css" />
+		<title>My Portfolio</title>
+		<script
+			src="https://kit.fontawesome.com/6d2897d832.js"
+			crossorigin="anonymous"
+		></script>
+	</head>
+	<body>
+		<nav>
+			<div id="header">
+				<div class="container">
+					<h1 id="h3"><span>N</span>ikola_Bilos</h1>
+					<ul id="sidemenu">
+						<li><a href="index.html">Home</a></li>
+						<li><a href="about.html">About</a></li>
+						<li><a href="my-works.html">My works</a></li>
+						<li><a href="contact.html">Contact</a></li>
+						<i class="fa-solid fa-xmark" onclick="closemenu()"></i>
+					</ul>
+					<i class="fa-solid fa-bars" onclick="openmenu()"></i>
+				</div>
+			</div>
+		</nav>
+		<div id="about">
+			<div class="container2">
+				<div class="row">
+					<div class="about-col-1">
+						<img src="images/cyber-security.jpg" alt="" />
+					</div>
+					<div class="about-col-2">
+						<h2 class="sub-title">About me</h2>
+						<p class="paragraf">
+							I come from Banja Luka, in Bosnia and Herzegovina, and I am 30
+							years old. I graduated from the Faculty of Graphic Design, where I
+							developed a strong visual sensibility. Currently, I am attending a
+							web development course to expand my technical skills. My goal is,
+							after gaining a few years of programming experience, to further
+							specialize in cybersecurity, where I see my future and my passion.
+						</p>
+
+						<div class="tab-titles">
+							<div
+								class="tab-links active-link"
+								onclick="opentab(event, 'skills')"
+							>
+								Skills
+							</div>
+							<div class="tab-links" onclick="opentab(event, 'expirience')">
+								Expirience
+							</div>
+							<div class="tab-links" onclick="opentab(event, 'education')">
+								Education
+							</div>
+						</div>
+						<div class="tab-contents active-tab" id="skills">
+							<ul>
+								<li><span>Frontend</span><br />Web/Dev</li>
+								<li><span>Back-end</span><br />Dev</li>
+								<li><span>Grafic</span><br />Design</li>
+							</ul>
+						</div>
+						<div class="tab-contents" id="expirience">
+							<ul>
+								<li><span>2026</span><br />CodeFactory</li>
+								<li><span>2026</span><br />CodeFactory</li>
+								<li><span>2018</span><br />BLC</li>
+							</ul>
+						</div>
+						<div class="tab-contents" id="education">
+							<ul>
+								<li><span>CodeFactory</span><br />2026</li>
+								<li><span>CodeFactory</span><br />2026</li>
+								<li><span>BLC</span><br />2018</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div id="services">
+				<div class="container3">
+					<h2 class="sub-title">My Services</h2>
+					<div class="service-list">
+						<div>
+							<i class="fa-solid fa-code"></i>
+							<h2>Frontend Development</h2>
+
+							<p>
+								I create modern, responsive, and user-friendly websites with
+								clean design and smooth interactions.
+							</p>
+							<a href="#">learn more</a>
+						</div>
+
+						<div>
+							<i class="fa-solid fa-code"></i>
+							<h2>Backend Development</h2>
+
+							<p>
+								I build secure and scalable backend systems, APIs, and databases
+								that ensure reliable performance.
+							</p>
+							<a href="#">learn more</a>
+						</div>
+
+						<div>
+							<i class="fa-solid fa-crop-simple"></i>
+							<h2>Graphic Design</h2>
+
+							<p>
+								I design creative visuals, logos, and branding materials that
+								make your business stand out.
+							</p>
+							<a href="#">learn more</a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<!-- footer -->
+		<footer>
+			<div class="container3">
+				<p>&copy; 2026 Nikola Bilos. All rights reserved.</p>
+
+				<ul>
+					<li><a href="index.html">Home</a></li>
+					<li><a href="about.html">About</a></li>
+					<li><a href="my-works.html">My works</a></li>
+					<li><a href="contact.html">Contact</a></li>
+				</ul>
+			</div>
+		</footer>
+		<!-- bacground -->
+
+		<canvas id="canvas">YOUR_TEXT</canvas>
+		<canvas id="canvas2">YOUR_TEXT</canvas>
+
+		<script src="script.js"></script>
+	</body>
+</html>
